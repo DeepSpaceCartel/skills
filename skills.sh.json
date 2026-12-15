@@ -48,6 +48,7 @@
       "description": "Building and structuring capabilities for AI agents.",
       "skills": [
         "deepagents",
+        "fastmcp",
         "skill"
       ]
     },
