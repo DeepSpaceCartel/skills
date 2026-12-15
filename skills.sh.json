@@ -47,6 +47,7 @@
       "title": "Agent Tooling",
       "description": "Building and structuring capabilities for AI agents.",
       "skills": [
+        "deepagents",
         "skill"
       ]
     },

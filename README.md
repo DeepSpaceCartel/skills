@@ -4,7 +4,7 @@ A small pack of project-agnostic [Agent Skills](https://agentskills.io/)
 covering public standards and conventions — release & documentation
 workflow, API design, data validation, eventing, application security,
 development environments, containers & Kubernetes, CI/CD, observability,
-infrastructure as code, BDD test specifications, core software design
+infrastructure as code, BDD test specifications, agent harnesses (Deep Agents), core software design
 principles, production engineering (data safety, pipelines, capacity,
 architecture review, infrastructure patterns, operations, builds), and
 Agent Skills authoring itself. None of these are specific
@@ -83,6 +83,7 @@ Building and structuring capabilities for AI agents.
 
 | Skill | What it covers |
 | --- | --- |
+| [`deepagents`](skills/deepagents/SKILL.md) | Building agents with LangChain's Deep Agents SDK — harness, backends and sandboxes, subagents, human-in-the-loop, memory, skills, production, the `dcode` CLI ([docs.langchain.com](https://docs.langchain.com/oss/python/deepagents/overview)) |
 | [`skill`](skills/skill/SKILL.md) | Writing, structuring, and reviewing Agent Skills — the `SKILL.md` format itself ([agentskills.io](https://agentskills.io/)) |
 
 ### Development Environments
