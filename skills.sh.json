@@ -26,7 +26,23 @@
       "title": "Data Validation",
       "description": "Describing and validating the shape of JSON data.",
       "skills": [
-        "json-schema"
+        "json-schema",
+        "zod-contracts"
+      ]
+    },
+    {
+      "title": "Web Front End",
+      "description": "Building web application screens: framework behaviour and accessibility.",
+      "skills": [
+        "nextjs",
+        "web-accessibility"
+      ]
+    },
+    {
+      "title": "Databases",
+      "description": "Protecting and separating data inside the database.",
+      "skills": [
+        "postgres-rls"
       ]
     },
     {
@@ -40,6 +56,8 @@
       "title": "Application Security",
       "description": "Security requirements and verification standards for building and assessing applications.",
       "skills": [
+        "access-control",
+        "oauth-oidc",
         "owasp-asvs"
       ]
     },
