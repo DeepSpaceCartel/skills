@@ -2,7 +2,7 @@
 
 A small pack of project-agnostic [Agent Skills](https://agentskills.io/)
 covering public standards and conventions — release & documentation
-workflow, API design, data validation, eventing, application security,
+workflow, API design, data validation, web front ends (Next.js, accessibility), eventing, application security,
 development environments, containers & Kubernetes, CI/CD, observability,
 infrastructure as code, BDD test specifications, agent harnesses (Deep Agents), MCP servers (FastMCP), core software design
 principles, production engineering (data safety, pipelines, capacity,
@@ -60,6 +60,14 @@ Describing and validating the shape of JSON data.
 | --- | --- |
 | [`json-schema`](skills/json-schema/SKILL.md) | JSON Schema 2020-12 — validation keywords, `$ref`/`$dynamicRef`, vocabularies, annotations ([json-schema.org](https://json-schema.org/draft/2020-12)) |
 | [`zod-contracts`](skills/zod-contracts/SKILL.md) | One Zod 4 schema shared by a TypeScript API and its front end — input vs output types, NestJS validation and serialization, JSON Schema and OpenAPI, forms, changing a contract safely ([zod.dev](https://zod.dev/)) |
+
+### Web Front End
+
+Building web application screens: framework behaviour and accessibility.
+
+| Skill | What it covers |
+| --- | --- |
+| [`nextjs`](skills/nextjs/SKILL.md) | Next.js App Router in front of a separate API — server and client components, data access, sessions and cookies, caching, server actions, headers and CSP, self-hosting ([nextjs.org](https://nextjs.org/docs/app)) |
 
 ### Eventing
 

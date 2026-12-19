@@ -31,6 +31,13 @@
       ]
     },
     {
+      "title": "Web Front End",
+      "description": "Building web application screens: framework behaviour and accessibility.",
+      "skills": [
+        "nextjs"
+      ]
+    },
+    {
       "title": "Eventing",
       "description": "Formats and envelopes for event-driven and pub-sub systems.",
       "skills": [
