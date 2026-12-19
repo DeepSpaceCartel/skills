@@ -94,6 +94,7 @@ assessing applications.
 | Skill | What it covers |
 | --- | --- |
 | [`access-control`](skills/access-control/SKILL.md) | Who may see and change which record — roles from memberships, ownership and tenant checks on every query, sharing, invitations and claiming, 404 vs 403, audit logs, attack tests ([owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)) |
+| [`oauth-oidc`](skills/oauth-oidc/SKILL.md) | OAuth 2.0 and OpenID Connect sign-in — code flow with PKCE, a backend for the browser, checking access tokens in an API, sessions, refresh and logout, Keycloak ([RFC 9700](https://www.rfc-editor.org/info/rfc9700/)) |
 | [`owasp-asvs`](skills/owasp-asvs/SKILL.md) | OWASP Application Security Verification Standard v5.0.0 — verification levels, requirement chapters, compliance assessment ([owasp.org](https://owasp.github.io/www-project-application-security-verification-standard/)) |
 
 ### Agent Tooling
