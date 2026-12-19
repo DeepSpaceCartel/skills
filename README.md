@@ -68,6 +68,7 @@ Building web application screens: framework behaviour and accessibility.
 | Skill | What it covers |
 | --- | --- |
 | [`nextjs`](skills/nextjs/SKILL.md) | Next.js App Router in front of a separate API — server and client components, data access, sessions and cookies, caching, server actions, headers and CSP, self-hosting ([nextjs.org](https://nextjs.org/docs/app)) |
+| [`web-accessibility`](skills/web-accessibility/SKILL.md) | WCAG 2.2 level AA for application screens — native HTML before ARIA, keyboard patterns, forms and errors, status messages, contrast, dragging, testing with axe-core and Playwright ([w3.org](https://www.w3.org/TR/WCAG22/)) |
 
 ### Eventing
 

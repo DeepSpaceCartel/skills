@@ -34,7 +34,8 @@
       "title": "Web Front End",
       "description": "Building web application screens: framework behaviour and accessibility.",
       "skills": [
-        "nextjs"
+        "nextjs",
+        "web-accessibility"
       ]
     },
     {
