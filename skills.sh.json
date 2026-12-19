@@ -56,6 +56,7 @@
       "title": "Application Security",
       "description": "Security requirements and verification standards for building and assessing applications.",
       "skills": [
+        "access-control",
         "owasp-asvs"
       ]
     },
