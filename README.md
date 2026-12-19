@@ -2,7 +2,7 @@
 
 A small pack of project-agnostic [Agent Skills](https://agentskills.io/)
 covering public standards and conventions — release & documentation
-workflow, API design, data validation, web front ends (Next.js, accessibility), eventing, application security,
+workflow, API design, data validation, web front ends (Next.js, accessibility), PostgreSQL row-level security, eventing, application security,
 development environments, containers & Kubernetes, CI/CD, observability,
 infrastructure as code, BDD test specifications, agent harnesses (Deep Agents), MCP servers (FastMCP), core software design
 principles, production engineering (data safety, pipelines, capacity,
@@ -69,6 +69,14 @@ Building web application screens: framework behaviour and accessibility.
 | --- | --- |
 | [`nextjs`](skills/nextjs/SKILL.md) | Next.js App Router in front of a separate API — server and client components, data access, sessions and cookies, caching, server actions, headers and CSP, self-hosting ([nextjs.org](https://nextjs.org/docs/app)) |
 | [`web-accessibility`](skills/web-accessibility/SKILL.md) | WCAG 2.2 level AA for application screens — native HTML before ARIA, keyboard patterns, forms and errors, status messages, contrast, dragging, testing with axe-core and Playwright ([w3.org](https://www.w3.org/TR/WCAG22/)) |
+
+### Databases
+
+Protecting and separating data inside the database.
+
+| Skill | What it covers |
+| --- | --- |
+| [`postgres-rls`](skills/postgres-rls/SKILL.md) | PostgreSQL row-level security as a second lock — policies, roles that bypass them, per-transaction settings behind PgBouncer, performance, migrations, tests ([postgresql.org](https://www.postgresql.org/docs/current/ddl-rowsecurity.html)) |
 
 ### Eventing
 
