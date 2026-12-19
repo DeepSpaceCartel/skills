@@ -59,6 +59,7 @@ Describing and validating the shape of JSON data.
 | Skill | What it covers |
 | --- | --- |
 | [`json-schema`](skills/json-schema/SKILL.md) | JSON Schema 2020-12 — validation keywords, `$ref`/`$dynamicRef`, vocabularies, annotations ([json-schema.org](https://json-schema.org/draft/2020-12)) |
+| [`zod-contracts`](skills/zod-contracts/SKILL.md) | One Zod 4 schema shared by a TypeScript API and its front end — input vs output types, NestJS validation and serialization, JSON Schema and OpenAPI, forms, changing a contract safely ([zod.dev](https://zod.dev/)) |
 
 ### Eventing
 

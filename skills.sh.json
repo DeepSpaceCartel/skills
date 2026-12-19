@@ -26,7 +26,8 @@
       "title": "Data Validation",
       "description": "Describing and validating the shape of JSON data.",
       "skills": [
-        "json-schema"
+        "json-schema",
+        "zod-contracts"
       ]
     },
     {
